@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "1.0.7",
- "url": "https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.7.exe",
- "size": 70761023,
- "notes": "• Se instalează în Program Files, cu sigla Exelis Code.\n• Titlurile rămase în rusă se traduc acum.\n• Actualizările vin de pe GitHub."
+ "versionCode": 9,
+ "versionName": "1.0.8",
+ "url": "https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe",
+ "size": 70759863,
+ "notes": "• Știrea se vede întreagă la mult mai multe site-uri (și la cele care blochează citirea).\n• Titlurile rămase în rusă se traduc acum.\n• Instalare în Program Files, cu sigla Exelis Code."
 }
