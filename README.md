@@ -9,7 +9,7 @@
 | | Versiune | Mărime | |
 | --- | --- | --- | --- |
 | **Windows 10 și 11** | 1.0.8 | 71 MB | [⬇️ Descarcă pentru Windows](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-NEWS-PC-Setup-1.0.8.exe) |
-| **Android 8 sau mai nou** | 1.4.3 | 36 MB | [⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.3.apk) |
+| **Android 8 sau mai nou** | 1.4.4 | 36 MB | [⬇️ Descarcă pentru Android](https://raw.githubusercontent.com/exelisromania/exelis-news-updates/main/EXELIS-24H-NEWS-1.4.4.apk) |
 
 E gratuită și nu cere cont. Contul de Telegram e opțional, dacă vrei să citești și canalele tale.
 
